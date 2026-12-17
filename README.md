@@ -6,11 +6,11 @@
 
 Fourier, Fourier–Legendre and Fourier–Bessel series, and the sampling theorem, right in the browser: on a computer, a tablet or a phone, in English or Portuguese, with nothing to install.
 
-[![Tests and deploy](https://github.com/HumbertoGimenesMacedo/Freya/actions/workflows/pages.yml/badge.svg)](https://github.com/HumbertoGimenesMacedo/Freya/actions/workflows/pages.yml)
+[![Tests and deploy](https://github.com/HumbertoGimenesMacedo/freya/actions/workflows/pages.yml/badge.svg)](https://github.com/HumbertoGimenesMacedo/freya/actions/workflows/pages.yml)
 [![Paper: DOI 10.33448/rsd-v12i2.40312](https://img.shields.io/badge/paper-10.33448%2Frsd--v12i2.40312-1f4fbf)](https://doi.org/10.33448/rsd-v12i2.40312)
 [![License: MIT](https://img.shields.io/badge/license-MIT-5b6271)](LICENSE)
 
-### [Open Freya](https://humbertogimenesmacedo.github.io/Freya/)
+### [Open Freya](https://humbertogimenesmacedo.github.io/freya/)
 
 </div>
 
@@ -28,7 +28,7 @@ Fourier, Fourier–Legendre and Fourier–Bessel series, and the sampling theore
 - **Sample a signal.** The **Sampling** tab shows the sampling theorem, the Nyquist rate and aliasing (see [Sampling](#sampling)).
 - **Follow the formulas.** The **Formulas** panel has the function, the partial sum, the coefficients and the error, with the exact coefficients of each example. Hover over a formula, or tap it, and the plot highlights what it describes.
 - **Switch languages.** The **PT | EN** switch at the top changes the whole page, numbers included: decimal point in English, decimal comma in Portuguese. The choice is remembered.
-- **Share an example.** Each example has its own address, such as [`#legendre-degrau`](https://humbertogimenesmacedo.github.io/Freya/#legendre-degrau) or [`#bessel-degrau`](https://humbertogimenesmacedo.github.io/Freya/#bessel-degrau); the sampling tab is at [`#amostragem`](https://humbertogimenesmacedo.github.io/Freya/#amostragem).
+- **Share an example.** Each example has its own address, such as [`#legendre-degrau`](https://humbertogimenesmacedo.github.io/freya/#legendre-degrau) or [`#bessel-degrau`](https://humbertogimenesmacedo.github.io/freya/#bessel-degrau); the sampling tab is at [`#amostragem`](https://humbertogimenesmacedo.github.io/freya/#amostragem).
 
 The plots fill the width and rearrange with the screen. On a laptop, where height is short, the spectrum moves to a column on the right; on wide screens, the formulas open beside the plots, and on phones they slide over the page. Dark mode follows the device, and all the mathematics on screen, axis numbers included, is LaTeX.
 
@@ -344,7 +344,7 @@ The Sampling tab follows this abstract:
 ## The MATLAB version
 
 > [!NOTE]
-> The version described in the paper, built with MATLAB App Designer, is kept in the [`v1-matlab`](https://github.com/HumbertoGimenesMacedo/Freya/tree/v1-matlab) tag.
+> The version described in the paper, built with MATLAB App Designer, is kept in the [`v1-matlab`](https://github.com/HumbertoGimenesMacedo/freya/tree/v1-matlab) tag.
 
 ## Roadmap
 
@@ -352,7 +352,7 @@ The Sampling tab follows this abstract:
 
 ## Contributing
 
-Bug reports and suggestions for examples are welcome in the [issues](https://github.com/HumbertoGimenesMacedo/Freya/issues/new/choose), which have their own forms. To work on the code, see the [contributing guide](.github/CONTRIBUTING.md).
+Bug reports and suggestions for examples are welcome in the [issues](https://github.com/HumbertoGimenesMacedo/freya/issues/new/choose), which have their own forms. To work on the code, see the [contributing guide](.github/CONTRIBUTING.md).
 
 ## Credits and licenses
 

@@ -16,8 +16,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-0858-6283"
 version: 2.0.0
 license: MIT
-repository-code: "https://github.com/HumbertoGimenesMacedo/Freya"
-url: "https://humbertogimenesmacedo.github.io/Freya/"
+repository-code: "https://github.com/HumbertoGimenesMacedo/freya"
+url: "https://humbertogimenesmacedo.github.io/freya/"
 keywords:
   - generalized Fourier series
   - Fourier series
