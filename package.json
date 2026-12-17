@@ -5,10 +5,10 @@
   "description": "Freya: generalized Fourier series, one term at a time, in the browser",
   "license": "MIT",
   "author": "Humberto Gimenes Macedo",
-  "homepage": "https://humbertogimenesmacedo.github.io/Freya/",
+  "homepage": "https://humbertogimenesmacedo.github.io/freya/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/HumbertoGimenesMacedo/Freya.git"
+    "url": "git+https://github.com/HumbertoGimenesMacedo/freya.git"
   },
   "keywords": [
     "fourier",

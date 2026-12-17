@@ -17,7 +17,7 @@ body:
     attributes:
       label: Page address
       description: The address ends with the name of the example.
-      placeholder: https://humbertogimenesmacedo.github.io/Freya/#legendre-degrau
+      placeholder: https://humbertogimenesmacedo.github.io/freya/#legendre-degrau
   - type: dropdown
     id: device
     attributes:

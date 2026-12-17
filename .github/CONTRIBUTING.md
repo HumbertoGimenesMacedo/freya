@@ -4,7 +4,7 @@ Thank you for your interest. This guide shows how to report a problem, suggest a
 
 ## Report a problem or suggest an example
 
-Use the [issue forms](https://github.com/HumbertoGimenesMacedo/Freya/issues/new/choose):
+Use the [issue forms](https://github.com/HumbertoGimenesMacedo/freya/issues/new/choose):
 
 - **Report a problem**, for something that doesn't work or looks wrong.
 - **Suggest an example or an improvement**, for a new function, a new series or a feature for teaching.
